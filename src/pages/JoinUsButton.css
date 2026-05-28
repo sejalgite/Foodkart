@@ -1,0 +1,39 @@
+.join-btn{
+
+    position: fixed;
+
+    bottom: 25px;
+
+    right: 25px;
+
+    background-color: #ff6b00;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 50px;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    display: flex;
+
+    align-items: center;
+
+    cursor: pointer;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+
+    z-index: 999;
+
+    transition: 0.3s;
+}
+
+.join-btn:hover{
+
+    background-color: #e65c00;
+
+    transform: scale(1.05);
+}
