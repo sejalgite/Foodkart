@@ -1,14 +1,16 @@
 import React, { useEffect, useState } from 'react'
 
 import {
-  Link,
   useNavigate
 } from 'react-router-dom'
+import VendorOrders from './VendorOrders'
+import VendorReviews from './VendorReviews'
 const VendorDashboard = () => {
 
   const [vendor, setVendor] = useState({})
 
   const [editMode, setEditMode] = useState(false)
+  const [activeSection, setActiveSection] = useState('profile')
   const navigate = useNavigate()
 
   useEffect(() => {
@@ -76,30 +78,33 @@ const VendorDashboard = () => {
 
   {/* PROFILE */}
 
-  <Link
-    to="/vendor-dashboard"
-    className="d-block text-white text-decoration-none mb-4"
+  <button
+    onClick={() => setActiveSection('profile')}
+    className="d-block text-white text-decoration-none mb-4 btn btn-link w-100 text-start"
+    style={{ color: 'white', fontSize: '1rem' }}
   >
     Profile
-  </Link>
+  </button>
 
   {/* REVIEWS & RATINGS */}
 
-  <Link
-    to="/vendor-reviews"
-    className="d-block text-white text-decoration-none mb-4"
+  <button
+    onClick={() => setActiveSection('dashboard')}
+    className="d-block text-white text-decoration-none mb-4 btn btn-link w-100 text-start"
+    style={{ color: 'white', fontSize: '1rem' }}
   >
     Dashboard
-  </Link>
+  </button>
 
   {/* ORDERS */}
 
-  <Link
-    to="/vendor-orders"
-    className="d-block text-white text-decoration-none mb-4"
+  <button
+    onClick={() => setActiveSection('orders')}
+    className="d-block text-white text-decoration-none mb-4 btn btn-link w-100 text-start"
+    style={{ color: 'white', fontSize: '1rem' }}
   >
     Orders
-  </Link>
+  </button>
 
   {/* LOGOUT */}
 
@@ -115,6 +120,9 @@ const VendorDashboard = () => {
         {/* CONTENT */}
 
         <div className="container mt-4">
+
+          {/* PROFILE SECTION */}
+          {activeSection === 'profile' && (
 
           <div className="card shadow p-4">
 
@@ -274,6 +282,22 @@ const VendorDashboard = () => {
             )}
 
           </div>
+
+          )}
+
+          {/* DASHBOARD SECTION */}
+          {activeSection === 'dashboard' && (
+
+            <VendorReviews />
+
+          )}
+
+          {/* ORDERS SECTION */}
+          {activeSection === 'orders' && (
+
+            <VendorOrders />
+
+          )}
 
         </div>
 

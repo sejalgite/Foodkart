@@ -1,0 +1,39 @@
+/* About page styles */
+.about-hero{
+  background: linear-gradient(90deg,#374151,#6b7280);
+  color: #fff;
+  padding: 60px 0;
+}
+.about-hero-inner{
+  text-align: center;
+}
+.about-hero .lead{
+  opacity: 0.95;
+  margin-top: 10px;
+}
+.about-visual{
+  font-size: 6rem;
+}
+.team-card{
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+  text-align: center;
+}
+.team-card .avatar{
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #e6e7eb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.cta-section .btn{
+  padding: 10px 20px;
+}
+@media (max-width: 576px){
+  .about-visual{font-size:4rem}
+}

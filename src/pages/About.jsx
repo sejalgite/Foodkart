@@ -1,44 +1,69 @@
 import React from 'react'
-import Spinner from 'react-bootstrap/Spinner';
-import Button from 'react-bootstrap/Button';
-import Card from 'react-bootstrap/Card';
-import Form from 'react-bootstrap/Form';
+import './About.css'
 
 const About = () => {
   return (
     <>
-   
- <div className='d-flex justify-content-center align-items-center vh-100' >
-  <Spinner animation="border" role="status">
-      <span className="visually-hidden">Loading...</span>
-    </Spinner>
-  </div> 
+      <header className="about-hero">
+        <div className="about-hero-inner">
+          <h1>About FoodKart</h1>
+          <p className="lead">Connecting local vendors with hungry customers — fresh, fast and friendly.</p>
+        </div>
+      </header>
 
-  <div className='mt-5 ms-5 d-flex'>
-<Card style={{ width: '18rem' }}>
-     <Form.Group controlId="formFile" className="mb-3">
-        <Form.Label>Default file input example</Form.Label>
-        <Form.Control type="file" />
-      </Form.Group>
-      <Form.Group controlId="formFileMultiple" className="mb-3">
-        <Form.Label>Multiple files input example</Form.Label>
-        <Form.Control type="file" multiple />
-      </Form.Group>
-      <Form.Group controlId="formFileDisabled" className="mb-3">
-        <Form.Label>Disabled file input example</Form.Label>
-        <Form.Control type="file" disabled />
-      </Form.Group>
-      <Form.Group controlId="formFileSm" className="mb-3">
-        <Form.Label>Small file input example</Form.Label>
-        <Form.Control type="file" size="sm" />
-      </Form.Group>
-      <Form.Group controlId="formFileLg" className="mb-3">
-        <Form.Label>Large file input example</Form.Label>
-        <Form.Control type="file" size="lg" />
-      </Form.Group>
-    </Card>
-  </div>
-      </>
+      <main className="about-content container mt-5">
+        <section className="row align-items-center mb-5">
+          <div className="col-md-6">
+            <h2>Our Mission</h2>
+            <p>
+              FoodKart helps small food vendors reach more customers by offering a
+              simple platform to showcase menus, accept orders, and build trust through reviews.
+            </p>
+            <ul>
+              <li>Support local businesses</li>
+              <li>Deliver fresh food options</li>
+              <li>Simple vendor tools</li>
+            </ul>
+          </div>
+          <div className="col-md-6 text-center">
+            <div className="about-visual">🍔</div>
+          </div>
+        </section>
+
+        <section className="team-section mb-5">
+          <h3>Meet Our Team</h3>
+          <div className="row">
+            <div className="col-sm-6 col-md-4 mb-3">
+              <div className="team-card p-3">
+                <div className="avatar">AG</div>
+                <h5>Aarav G.</h5>
+                <p className="small">Product & Partnerships</p>
+              </div>
+            </div>
+            <div className="col-sm-6 col-md-4 mb-3">
+              <div className="team-card p-3">
+                <div className="avatar">SS</div>
+                <h5>Sneha S.</h5>
+                <p className="small">Design</p>
+              </div>
+            </div>
+            <div className="col-sm-6 col-md-4 mb-3">
+              <div className="team-card p-3">
+                <div className="avatar">RK</div>
+                <h5>Rohit K.</h5>
+                <p className="small">Engineering</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="cta-section text-center mb-5">
+          <h4>Want to join as a vendor?</h4>
+          <p>We make onboarding simple — get started in minutes.</p>
+          <button className="btn btn-primary">Become a Vendor</button>
+        </section>
+      </main>
+    </>
   )
 }
 

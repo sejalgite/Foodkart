@@ -3,7 +3,6 @@ import React from 'react'
 const VendorReviews = () => {
   return (
     <>
-
       <div className="container mt-5">
 
         <div className="card shadow p-4">
